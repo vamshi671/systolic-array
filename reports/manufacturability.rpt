@@ -1,0 +1,19 @@
+Design Name: top
+Run Directory: /openlane/designs/systolic_array_top/runs/RUN_2026.07.23_10.04.34
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/systolic_array_top/runs/RUN_2026.07.23_10.04.34/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/systolic_array_top/runs/RUN_2026.07.23_10.04.34/logs/signoff/41-top.lef.lvs.log
+Number of nets: 7472                       |Number of nets: 7472                       
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/systolic_array_top/runs/RUN_2026.07.23_10.04.34/logs/signoff/43-arc.log
+Pin violations: 4
+Net violations: 4
